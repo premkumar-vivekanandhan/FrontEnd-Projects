@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login</title>
+    <style>
+        form{
+            display: flex;
+            flex-direction: column;
+            width: 310px;
+            height: 300px;
+            border: 2px solid red;
+            padding: 25px;
+            text-align: center;
+            background: conic-gradient(from 135deg in oklch, oklch(88.19% 0.0978 82.27) 0.0%,
+             oklch(83.76% 0.0894 22.81) 12.5%, oklch(78.72% 0.1301 4.83) 25.0%, oklch(75.45% 0.1485 16.22) 37.5%,
+              oklch(76.85% 0.1389 11.46) 50.0%, oklch(81.68% 0.1051 11.88) 62.5%, oklch(86.79% 0.0790 50.05) 75.0%, oklch(90.45% 0.1087 89.66) 87.5%, oklch(90.94% 0.0702 71.71) 100.0%);
+              margin-left: 470px;
+              margin-top: 100px;
+              border-radius: 30px;
+              
+        }
+        label{
+            display: block;
+            padding: 5px 0px;
+
+        }
+        input{
+            height: 20px;
+            width: 200px;
+            border-radius: 10px;
+        }
+        button{
+            display: block;
+            margin-top: 20px;
+            margin-left: 100px;
+            width: 100px;
+            background-color: greenyellow;
+            cursor: pointer;
+            height: 30px;
+        }
+
+        a{
+            background-color: aqua;
+            color: brown;
+            border-radius: 10px;
+            
+        
+        }
+    </style>
+</head>
+<body>
+<form id="form">
+    <div>
+        <h2>Student Login</h2>
+        <label for="name">Name:</label>
+        <input id="name" type="text" placeholder="enter your name">
+
+        <label for="email">Email:</label>
+        <input id="email" type="email" placeholder="enter your email">
+
+        <label for="password">Password:</label>
+        <input id="password" type="password" placeholder="enter your valid password">
+
+        <button type="submit">Login</button>
+
+        <h3><a href="studentForm.html" target="_blank">New Register</a></h3>
+    </div>
+</form>
+
+
+
+
+
+    <script src="studentFormLogin.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <link rel="stylesheet" href="studentForm.css">
+
+    
+</head>
+<body>
+
+<div >
+    <form id="studentregister">
+        <h1>Student Registration</h1>
+        <div>
+            <label for="name">Name:</label>
+            <input id="name" type="text" placeholder="enter your name">
+            <p id="message"></p>
+
+            <label for="mobile">Mobile number:</label>
+            <input id="mobile" type="number" placeholder="enter your mobile number">
+
+          
+            <label for="email">Email Id :</label>
+            <input id="email" type="email" placeholder="enter your email id">
+
+            <label for="password">Password</label>
+            <input id="password" type="password" placeholder="enter your password">
+ 
+            <label for="course">Select  Your Course :</label>
+            <select id="course">
+                <option>Full Stack</option>
+                <option>Data Analytics</option>
+                <option>Cloud Computing</option>
+                <option>Digital Marketing</option>
+                <option>Data Science</option>
+                <option>Cyber Security</option>
+                <option>Data Structure & Algorithm</option>
+            </select>
+
+            <label for="dob">Date Of Birth :</label>
+            <input id="dob" type="date">
+
+            <label for="photo">Upload Your Photo :</label>
+            <input id="photo" type="file">
+            <button type="submit">Register</button> 
+
+           <h3> <a href="studentFormLogin.html" target="_blank">You Have Already Registered</a> </h3>
+
+
+        </div>
+    </form>
+</div>
+
+
+     <script src="studentForm.js" defer></script> 
+
+   </body>
+</html>
